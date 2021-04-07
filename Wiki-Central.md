@@ -5,7 +5,7 @@ The wiki is for contributors to the Event Schema who will be collaborating in Gi
 As we progress, we'll update this wiki, including things like:
 
 * Instructions on how to use Github, including using Projects 
-* A process guide for how we review and ratify new suggestions (as "issues")
+* A process guide for how we review and ratify new suggestions
 * A list of contributors - potentially with contact details
 * Updates or release notes to document what's changed over time
 
@@ -14,5 +14,5 @@ As we progress, we'll update this wiki, including things like:
 
 # Suggestions
 
-How else might we be using the Wiki? Please add your comments and suggestions below.
+How else might we be using the Wiki? Go to the 'Discussions' tab in Github and leave a comment or suggestion.
 
